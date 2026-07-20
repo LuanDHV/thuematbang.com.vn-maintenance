@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <title>Thuê Mặt Bằng - Đang cập nhật</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --primary: #f7aa1b;
+        --primary-strong: #d98c00;
+        --app: #f8f6f2;
+        --surface: #ffffff;
+        --heading: #18160f;
+        --body: #302d26;
+        --secondary: #6e6a62;
+        --muted: #a8a49e;
+        --hairline: rgba(61, 32, 10, 0.12);
+        --shadow: 0 24px 70px rgba(26, 18, 8, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+      }
+
+      body {
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background:
+          radial-gradient(
+            circle at 18% 18%,
+            rgba(247, 170, 27, 0.16),
+            transparent 28%
+          ),
+          linear-gradient(135deg, #fbfaf7 0%, var(--app) 52%, #f1ece2 100%);
+        color: var(--body);
+        font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+        line-height: 1.6;
+        text-rendering: optimizeLegibility;
+      }
+
+      main {
+        width: min(100%, 760px);
+        padding: clamp(28px, 6vw, 56px);
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid var(--hairline);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+      }
+
+      .mark {
+        width: 48px;
+        height: 48px;
+        display: grid;
+        place-items: center;
+        flex: 0 0 auto;
+        border-radius: 10px;
+        background: var(--primary);
+        color: #ffffff;
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: 0;
+        box-shadow: 0 12px 30px rgba(247, 170, 27, 0.28);
+      }
+
+      .status {
+        width: fit-content;
+        margin-bottom: 18px;
+        padding: 8px 12px;
+        border: 1px solid rgba(247, 170, 27, 0.35);
+        border-radius: 999px;
+        background: #fff4dc;
+        color: #7a4c00;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      h1 {
+        max-width: 680px;
+        margin: 0;
+        color: var(--heading);
+        font-size: clamp(30px, 6vw, 52px);
+        line-height: 1.12;
+        font-weight: 800;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        max-width: 650px;
+        margin: 20px 0 0;
+        color: var(--secondary);
+        font-size: clamp(16px, 2.5vw, 18px);
+      }
+
+      .details {
+        display: grid;
+        gap: 14px;
+        margin: clamp(28px, 5vw, 42px) 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .details li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        color: var(--body);
+        font-size: 15px;
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        margin-top: 8px;
+        flex: 0 0 auto;
+        border-radius: 50%;
+        background: var(--primary);
+      }
+
+      .footer {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: clamp(32px, 6vw, 52px);
+        padding-top: 22px;
+        border-top: 1px solid var(--hairline);
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .footer strong {
+        color: var(--primary);
+        font-weight: 700;
+      }
+
+      @media (max-width: 520px) {
+        body {
+          padding: 16px;
+        }
+
+        main {
+          padding: 24px;
+        }
+
+        .footer {
+          display: grid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main aria-labelledby="maintenance-title">
+      <div class="status">Đang cập nhật hệ thống</div>
+
+      <h1 id="maintenance-title">Website đang được bảo trì và cập nhật.</h1>
+
+      <p class="lead">
+        Chúng tôi đang nâng cấp một số hạng mục để cải thiện trải nghiệm sử
+        dụng. Cảm ơn bạn đã thông cảm và vui lòng quay lại sau ít phút.
+      </p>
+
+      <ul class="details" aria-label="Thông tin bảo trì">
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <span
+            >Các dữ liệu và tài khoản hiện có vẫn được giữ nguyên trong quá
+            trình cập nhật.</span
+          >
+        </li>
+        <li>
+          <span class="dot" aria-hidden="true"></span>
+          <span
+            >Nếu bạn đang cần hỗ trợ trong thời gian bảo trì, vui lòng liên hệ
+            đội ngũ Thuê Mặt Bằng.</span
+          >
+        </li>
+      </ul>
+
+      <div class="footer">
+        <span><strong class="brand">thuematbang.com.vn</strong></span>
+        <span>Trang thông báo bảo trì và cập nhật hệ thống.</span>
+      </div>
+    </main>
+  </body>
+</html>
